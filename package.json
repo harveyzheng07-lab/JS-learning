@@ -30,4 +30,5 @@
     "globals": "^17.9.0",
     "vitest": "^4.1.10"
   }
+  "tests": "vitest --run"
 }
